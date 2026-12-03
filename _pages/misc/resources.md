@@ -101,7 +101,7 @@ ECM <https://odysee.com/Elliptic-Curve-Multiplication:4> <br>
 LLL <https://odysee.com/LLL_CTF_Guide:f> <br>
 Modern Recon Red Team <https://youtu.be/B1YcflQRvOI> <br>
 Windows Internals <https://youtu.be/AjzXGaH5VPY> <br>
-
+<https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF> <br>
 
 ## Operating systems
 
